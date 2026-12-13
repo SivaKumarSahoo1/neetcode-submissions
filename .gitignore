@@ -1,0 +1,5 @@
+# Keep only the solutions and GitHub configuration under version control by default.
+/*
+!/.gitignore
+!/Data Structures & Algorithms/
+!/.github/
